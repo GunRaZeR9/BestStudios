@@ -5,6 +5,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build && node scripts/gen-sitemap.mjs",
+    "build:gh-pages": "ng build --base-href /BestStudios/ && node scripts/fix-gh-pages-paths.mjs && node scripts/gen-sitemap.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "fonts": "node scripts/fetch-fonts.mjs",
