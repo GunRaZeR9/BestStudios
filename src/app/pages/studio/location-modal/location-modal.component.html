@@ -1,0 +1,83 @@
+<dialog #dialog class="modal" (close)="closed.emit()" (click)="onBackdropClick($event)">
+  @if (location(); as loc) {
+    <div class="modal__panel">
+      <button
+        type="button"
+        class="modal__close"
+        [attr.aria-label]="'common.close' | translate"
+        (click)="closed.emit()"
+      >
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <!-- tabindex makes the horizontal scroller reachable by keyboard. -->
+      <div
+        class="modal__gallery"
+        tabindex="0"
+        role="group"
+        [attr.aria-label]="'studio.locations.items.' + loc.id + '.name' | translate"
+      >
+        @for (photo of loc.photos; track photo.src) {
+          <img
+            [src]="photo.src"
+            [width]="photo.width"
+            [height]="photo.height"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        }
+      </div>
+
+      <div class="modal__body">
+        <h2 class="modal__title">
+          {{ 'studio.locations.items.' + loc.id + '.name' | translate }}
+        </h2>
+
+        <p class="modal__description">
+          {{ 'studio.locations.items.' + loc.id + '.description' | translate }}
+        </p>
+
+        <dl class="modal__facts">
+          <div>
+            <dt>{{ 'contact.details.addressLabel' | translate }}</dt>
+            <dd>
+              @if (loc.confirmed) {
+                {{ loc.street }}, {{ loc.city }}, {{ loc.region }}
+              } @else {
+                {{ 'studio.locations.addressPending' | translate }}
+              }
+            </dd>
+          </div>
+          <div>
+            <dt>{{ 'contact.details.phoneLabel' | translate }}</dt>
+            <dd><a [href]="'tel:' + (loc.phone ?? site.phone)">{{ site.phoneDisplay }}</a></dd>
+          </div>
+          <div>
+            <dt>{{ 'contact.details.emailLabel' | translate }}</dt>
+            <dd><a [href]="'mailto:' + site.email">{{ site.email }}</a></dd>
+          </div>
+        </dl>
+
+        @if (loc.mapsUrl) {
+          <a class="btn btn--ghost" [href]="loc.mapsUrl" target="_blank" rel="noopener noreferrer">
+            {{ 'common.getDirections' | translate }}
+          </a>
+        }
+      </div>
+
+      @if (loc.mapEmbedUrl) {
+        <iframe
+          class="modal__map"
+          [src]="mapUrl(loc.mapEmbedUrl)"
+          [title]="'contact.mapTitle' | translate"
+          height="280"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      }
+    </div>
+  }
+</dialog>

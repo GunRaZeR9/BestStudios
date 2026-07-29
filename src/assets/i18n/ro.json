@@ -1,0 +1,486 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "about": "Despre noi",
+    "studio": "Studio",
+    "training": "Training",
+    "testimonials": "Testimoniale",
+    "contact": "Contact",
+    "menu": "Meniu",
+    "openMenu": "Deschide meniul",
+    "closeMenu": "Închide meniul",
+    "cta": "Programează o vizită"
+  },
+  "breadcrumb": {
+    "about": "Despre noi",
+    "studio": "Studio",
+    "training": "Training",
+    "testimonials": "Testimoniale",
+    "contact": "Contact",
+    "cookies": "Politica de cookies",
+    "gdpr": "GDPR",
+    "terms": "Termeni și condiții"
+  },
+  "common": {
+    "learnMore": "Vezi mai mult",
+    "skipToContent": "Sari la conținut",
+    "callUs": "Sună-ne",
+    "writeUs": "Scrie-ne",
+    "getDirections": "Deschide în Google Maps",
+    "close": "Închide",
+    "loading": "Se încarcă…"
+  },
+  "seo": {
+    "home": {
+      "title": "Studio profesional în Târgu Mureș",
+      "description": "Best Studios Târgu Mureș — spații de lucru profesionale, echipamente de ultimă generație, training structurat și suport permanent, în inima Transilvaniei."
+    },
+    "about": {
+      "title": "Despre noi",
+      "description": "Peste 8 ani de experiență în administrarea unui studio profesional în Târgu Mureș: o echipă stabilă, standarde clare și grijă pentru fiecare detaliu."
+    },
+    "studio": {
+      "title": "Studio și locații",
+      "description": "Camere echipate 4K, internet de mare viteză, spații de confort și securitate 24/7. Vezi facilitățile și locațiile Best Studios."
+    },
+    "training": {
+      "title": "Training și mentoring",
+      "description": "Program de pregătire de două săptămâni, gratuit, cu sesiuni teoretice, practică asistată, mentoring 1:1 și urmărirea progresului."
+    },
+    "testimonials": {
+      "title": "Testimoniale",
+      "description": "Ce spun persoanele care lucrează în studiourile noastre din Târgu Mureș despre echipă, spații și suportul primit."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Adresă, program și formular de contact pentru Best Studios Târgu Mureș. Îți răspundem în cel mai scurt timp."
+    },
+    "cookies": {
+      "title": "Politica de cookies",
+      "description": "Cum folosește Best Studios Târgu Mureș modulele cookie și cum îți poți gestiona preferințele."
+    },
+    "gdpr": {
+      "title": "Protecția datelor (GDPR)",
+      "description": "Cum colectăm, folosim și protejăm datele cu caracter personal, conform Regulamentului (UE) 2016/679."
+    },
+    "terms": {
+      "title": "Termeni și condiții",
+      "description": "Condițiile de utilizare a site-ului Best Studios Târgu Mureș."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Târgu Mureș · Transilvania",
+      "title": "Studio profesional în inima Transilvaniei",
+      "subtitle": "Spații amenajate cu atenție la detaliu, echipamente de ultimă generație și o echipă care este alături de tine din prima zi.",
+      "primaryCta": "Vizitează studioul",
+      "secondaryCta": "Vezi facilitățile"
+    },
+    "stats": [
+      { "value": "100+", "label": "Colaboratori activi" },
+      { "value": "5★", "label": "Rating" },
+      { "value": "24/7", "label": "Suport" },
+      { "value": "8+", "label": "Ani de experiență" }
+    ],
+    "aboutPreview": {
+      "eyebrow": "Despre noi",
+      "title": "Excelența în fiecare detaliu",
+      "body": "Peste opt ani de experiență ne-au învățat că diferența o fac lucrurile mici: un spațiu curat și liniștit, echipamente care funcționează impecabil și oameni pe care te poți baza. Asta construim, zi de zi."
+    },
+    "studioPreview": {
+      "eyebrow": "Studio",
+      "title": "Facilități de ultimă generație",
+      "body": "Camere echipate profesional, internet de mare viteză, spații de confort dedicate și securitate permanentă. Fiecare cameră este gândită ca un spațiu de lucru complet."
+    },
+    "trainingPreview": {
+      "eyebrow": "Training",
+      "title": "Pregătire structurată, de la zero",
+      "body": "Un program de două săptămâni, gratuit, care combină sesiuni teoretice, practică asistată și mentoring individual. După program, sprijinul continuă."
+    },
+    "testimonialsPreview": {
+      "eyebrow": "Testimoniale",
+      "title": "Ce spun colaboratorii noștri",
+      "body": "Experiențe reale ale persoanelor care lucrează în studiourile noastre — despre echipă, despre spații și despre suportul primit."
+    },
+    "contactPreview": {
+      "eyebrow": "Contact",
+      "title": "Hai să ne cunoaștem",
+      "body": "Programează o vizită la studio, fără nicio obligație. Îți arătăm spațiile, îți răspundem la întrebări și decizi în ritmul tău."
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Despre noi",
+      "title": "Excelența în fiecare detaliu",
+      "subtitle": "Suntem un studio din Târgu Mureș construit pe grijă pentru oameni, profesionalism și standarde care nu se negociază."
+    },
+    "story": {
+      "title": "Peste 8 ani de experiență",
+      "paragraphs": [
+        "Am pornit dintr-un spațiu mic din Târgu Mureș, cu ideea simplă că un mediu de lucru bun schimbă totul. De atunci am crescut constant, dar principiul a rămas neschimbat: investim întâi în spații, echipamente și oameni, iar rezultatele vin de la sine.",
+        "Astăzi echipa noastră administrează studiouri complet utilate, cu suport tehnic permanent și un program de pregătire propriu. Fiecare persoană care intră pe ușă primește același lucru: condiții profesionale și o echipă care răspunde când are nevoie."
+      ]
+    },
+    "mission": {
+      "title": "Misiunea noastră",
+      "body": "Să oferim un mediu de lucru sigur, discret și cu adevărat profesional, în care fiecare colaborator are tot ce îi trebuie ca să se concentreze pe munca lui — și oameni alături care îl ajută să crească."
+    },
+    "values": [
+      {
+        "title": "Comunitate puternică",
+        "body": "O echipă unită, în care experiența se împarte deschis și nimeni nu învață singur."
+      },
+      {
+        "title": "Siguranță maximă",
+        "body": "Acces controlat, supraveghere permanentă și discreție totală asupra datelor personale."
+      },
+      {
+        "title": "Rezultate rapide",
+        "body": "Pregătire structurată și îndrumare constantă, astfel încât primele săptămâni să conteze."
+      }
+    ]
+  },
+  "studio": {
+    "hero": {
+      "eyebrow": "Studio",
+      "title": "Facilități de ultimă generație în inima Târgu Mureșului",
+      "subtitle": "Fiecare spațiu este amenajat, întreținut și verificat de echipa noastră, ca să găsești totul pregătit când ajungi."
+    },
+    "premiumFacilities": {
+      "eyebrow": "Facilități premium",
+      "title": "Tot ce îți trebuie, deja pregătit",
+      "items": [
+        {
+          "title": "Camere 4K",
+          "body": "Echipamente video și audio profesionale, calibrate și verificate periodic de echipa tehnică."
+        },
+        {
+          "title": "Internet de mare viteză",
+          "body": "Conexiune dedicată, cu redundanță, astfel încât o sesiune să nu depindă niciodată de rețea."
+        },
+        {
+          "title": "Spații de confort",
+          "body": "Zone de relaxare, bucătărie utilată și stații de machiaj, manichiură și gene."
+        },
+        {
+          "title": "Securitate 24/7",
+          "body": "Acces pe bază de card, supraveghere permanentă și personal disponibil în orice moment."
+        }
+      ],
+      "tags": ["Aer condiționat", "Izolare fonică", "Iluminat profesional", "Curățenie zilnică"]
+    },
+    "locations": {
+      "eyebrow": "Locații",
+      "title": "Unde ne găsești",
+      "subtitle": "Apasă pe o locație pentru detalii complete, fotografii și indicații rutiere.",
+      "viewDetails": "Vezi detalii",
+      "addressPending": "Adresa completă se comunică la contact",
+      "items": {
+        "targu-mures": {
+          "name": "Studio Târgu Mureș",
+          "short": "Locația principală, cu spații de lucru complet echipate și acces facil din centru.",
+          "description": "Studioul nostru principal, amenajat pe mai multe camere independente, cu izolare fonică, iluminat profesional și zone comune de confort. Parcare disponibilă și acces controlat 24/7."
+        },
+        "brasov": {
+          "name": "Studio Brașov",
+          "short": "Locație în pregătire. Contactează-ne pentru detalii și o vizită.",
+          "description": "Extinderea noastră în Brașov urmează același standard ca locația din Târgu Mureș: camere complet echipate, spații de confort și suport permanent. Adresa exactă și programul de vizitare se comunică la contact."
+        }
+      }
+    }
+  },
+  "training": {
+    "hero": {
+      "eyebrow": "Training",
+      "title": "Pregătire structurată, complet gratuită",
+      "subtitle": "Un program de două săptămâni care te duce de la primele noțiuni la lucru independent, cu mentoring care continuă și după."
+    },
+    "program": {
+      "title": "Cum decurge programul",
+      "weeks": [
+        {
+          "label": "Săptămâna 1",
+          "title": "Fundamente",
+          "items": [
+            "Familiarizarea cu echipamentele și cu spațiul de lucru",
+            "Noțiuni de imagine, lumină și sunet",
+            "Comunicare, limbaj și prezență în fața camerei",
+            "Reguli de siguranță, discreție și protecția datelor"
+          ]
+        },
+        {
+          "label": "Săptămâna 2",
+          "title": "Practică",
+          "items": [
+            "Sesiuni practice asistate de un mentor",
+            "Feedback individual după fiecare sesiune",
+            "Organizarea programului și a rutinei de lucru",
+            "Strategii de dezvoltare pe termen lung"
+          ]
+        },
+        {
+          "label": "După program",
+          "title": "Mentoring continuu",
+          "items": [
+            "Mentor dedicat, disponibil oricând ai nevoie",
+            "Sesiuni periodice de analiză a progresului",
+            "Suport tehnic permanent în studio"
+          ]
+        }
+      ]
+    },
+    "pillars": [
+      {
+        "title": "Cursuri teoretice",
+        "body": "Materiale clare și pe înțelesul oricui, fără jargon și fără presiune."
+      },
+      {
+        "title": "Sesiuni practice",
+        "body": "Exersezi în studio, cu echipamente reale și cu un mentor lângă tine."
+      },
+      {
+        "title": "Mentoring 1:1",
+        "body": "Un singur om responsabil de progresul tău, de la prima zi înainte."
+      },
+      {
+        "title": "Urmărirea progresului",
+        "body": "Obiective stabilite împreună și evaluări periodice, ca să știi mereu unde ești."
+      }
+    ]
+  },
+  "testimonials": {
+    "hero": {
+      "eyebrow": "Testimoniale",
+      "title": "Ce spun colaboratorii noștri",
+      "subtitle": "Experiențe reale, împărtășite de persoane care lucrează zi de zi în studiourile noastre."
+    },
+    "items": [
+      {
+        "name": "Alexandra M.",
+        "role": "Colaborator",
+        "quote": "Am venit fără nicio experiență și fără să știu la ce să mă aștept. Echipa m-a preluat de la zero, cu răbdare, și mi-a explicat totul pas cu pas. Cel mai mult contează că știu că am pe cine să sun oricând apare ceva."
+      },
+      {
+        "name": "Maria D.",
+        "role": "Colaborator",
+        "quote": "Spațiile sunt impecabile și totul funcționează. Nu am avut niciodată senzația că trebuie să mă descurc singură."
+      },
+      {
+        "name": "Andreea P.",
+        "role": "Colaborator",
+        "quote": "Trainingul m-a ajutat enorm. În două săptămâni am ajuns să mă simt complet în largul meu."
+      },
+      {
+        "name": "Iulia R.",
+        "role": "Colaborator",
+        "quote": "Atmosfera din studio este relaxată și profesională în același timp. Exact ce căutam."
+      }
+    ],
+    "note": "Testimonialele sunt publicate cu acordul persoanelor care le-au oferit. Numele sunt prescurtate pentru protejarea identității."
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Hai să ne cunoaștem",
+      "subtitle": "Scrie-ne sau sună-ne și stabilim o vizită la studio, fără nicio obligație."
+    },
+    "details": {
+      "addressLabel": "Adresă",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-mail",
+      "hoursLabel": "Program",
+      "hours": [
+        { "days": "Luni – Vineri", "value": "10:00 – 22:00" },
+        { "days": "Sâmbătă", "value": "10:00 – 20:00" },
+        { "days": "Duminică", "value": "12:00 – 18:00" }
+      ]
+    },
+    "form": {
+      "title": "Trimite-ne un mesaj",
+      "name": "Nume",
+      "namePlaceholder": "Numele tău",
+      "age": "Vârstă",
+      "agePlaceholder": "Vârsta ta",
+      "phone": "Telefon",
+      "phonePlaceholder": "07xx xxx xxx",
+      "email": "E-mail",
+      "emailPlaceholder": "adresa@exemplu.ro",
+      "message": "Mesaj",
+      "messagePlaceholder": "Cum te putem ajuta?",
+      "consent": "Sunt de acord cu prelucrarea datelor mele conform politicii de confidențialitate.",
+      "submit": "Trimite mesajul",
+      "sending": "Se trimite…",
+      "success": "Mesajul a fost trimis. Revenim cu un răspuns în cel mai scurt timp.",
+      "error": "Mesajul nu a putut fi trimis. Te rugăm să încerci din nou sau să ne suni.",
+      "rateLimited": "Ai trimis deja un mesaj. Te rugăm să aștepți un minut înainte de a trimite altul.",
+      "errors": {
+        "required": "Acest câmp este obligatoriu.",
+        "email": "Introdu o adresă de e-mail validă.",
+        "phone": "Introdu un număr de telefon valid.",
+        "age": "Trebuie să ai cel puțin 18 ani.",
+        "minlength": "Mesajul este prea scurt."
+      }
+    },
+    "mapTitle": "Harta locației studioului din Târgu Mureș"
+  },
+  "legal": {
+    "lastUpdated": "Ultima actualizare",
+    "lastUpdatedValue": "27 iulie 2026",
+    "draftNotice": "Acest document este o versiune inițială și trebuie revizuită de un consilier juridic înainte de publicare.",
+    "cookies": {
+      "title": "Politica de cookies",
+      "intro": "Această politică explică ce module cookie folosim pe beststudiostargumures.ro, în ce scop și cum îți poți gestiona preferințele.",
+      "sections": [
+        {
+          "heading": "Ce sunt modulele cookie",
+          "paragraphs": [
+            "Modulele cookie sunt fișiere text de mici dimensiuni pe care un site le stochează în browserul tău. Ele permit site-ului să rețină informații despre vizita ta, cum ar fi preferințele setate sau starea unei sesiuni."
+          ]
+        },
+        {
+          "heading": "Ce cookie-uri folosim",
+          "paragraphs": [
+            "Cookie-uri strict necesare — asigură funcționarea de bază a site-ului, inclusiv reținerea opțiunii tale privind banner-ul de cookies. Acestea nu pot fi dezactivate.",
+            "Cookie-uri de analiză — ne ajută să înțelegem cum este folosit site-ul, în formă agregată și anonimizată. Sunt activate doar cu acordul tău.",
+            "Nu folosim cookie-uri de publicitate și nu vindem date către terți."
+          ]
+        },
+        {
+          "heading": "Cookie-uri ale terților",
+          "paragraphs": [
+            "Pagina de contact include o hartă Google Maps. La încărcarea hărții, Google poate seta propriile cookie-uri, guvernate de politica de confidențialitate Google."
+          ]
+        },
+        {
+          "heading": "Cum îți gestionezi preferințele",
+          "paragraphs": [
+            "Poți accepta sau respinge cookie-urile opționale din banner-ul afișat la prima vizită. Poți, de asemenea, șterge sau bloca modulele cookie din setările browserului tău, cu mențiunea că unele funcționalități ale site-ului pot fi afectate."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "Pentru orice întrebare legată de această politică, scrie-ne la adresa de e-mail din secțiunea de contact."
+          ]
+        }
+      ]
+    },
+    "gdpr": {
+      "title": "Protecția datelor cu caracter personal",
+      "intro": "Prelucrăm datele cu caracter personal în conformitate cu Regulamentul (UE) 2016/679 (GDPR). Acest document explică ce date colectăm, în ce scop și ce drepturi ai.",
+      "sections": [
+        {
+          "heading": "Operatorul de date",
+          "paragraphs": [
+            "Operatorul datelor este Best Studios Târgu Mureș, cu punctul de lucru în Strada Fabricii de Zahăr nr. 8, Târgu Mureș, județul Mureș, România. Poți lua legătura cu noi la datele de contact publicate pe acest site."
+          ]
+        },
+        {
+          "heading": "Ce date colectăm",
+          "paragraphs": [
+            "Prin formularul de contact colectăm numele, vârsta, numărul de telefon, adresa de e-mail și conținutul mesajului tău.",
+            "Colectăm, de asemenea, date tehnice minime necesare funcționării site-ului, conform politicii de cookies."
+          ]
+        },
+        {
+          "heading": "Scopul și temeiul prelucrării",
+          "paragraphs": [
+            "Folosim datele exclusiv pentru a răspunde solicitării tale și pentru a stabili o eventuală întâlnire. Temeiul juridic este consimțământul tău, exprimat la trimiterea formularului.",
+            "Nu folosim datele pentru profilare automată și nu luăm decizii automate care să te afecteze."
+          ]
+        },
+        {
+          "heading": "Cât timp păstrăm datele",
+          "paragraphs": [
+            "Păstrăm datele transmise prin formularul de contact pentru maximum 12 luni de la ultima interacțiune, după care le ștergem, cu excepția situațiilor în care legea impune o perioadă mai lungă."
+          ]
+        },
+        {
+          "heading": "Cui transmitem datele",
+          "paragraphs": [
+            "Mesajele trimise prin formular sunt procesate de furnizorul nostru de servicii de e-mail, în calitate de persoană împuternicită. Nu vindem și nu închiriem date cu caracter personal."
+          ]
+        },
+        {
+          "heading": "Drepturile tale",
+          "paragraphs": [
+            "Ai dreptul de acces, rectificare, ștergere, restricționare a prelucrării, portabilitate a datelor și dreptul de a te opune prelucrării. Îți poți retrage oricând consimțământul.",
+            "Pentru exercitarea acestor drepturi, scrie-ne la adresa de e-mail publicată pe site. Ai, de asemenea, dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)."
+          ]
+        },
+        {
+          "heading": "Securitatea datelor",
+          "paragraphs": [
+            "Aplicăm măsuri tehnice și organizatorice rezonabile pentru a proteja datele împotriva accesului neautorizat, pierderii sau divulgării."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termeni și condiții",
+      "intro": "Prin accesarea și utilizarea site-ului beststudiostargumures.ro accepți termenii de mai jos. Dacă nu ești de acord cu ei, te rugăm să nu folosești site-ul.",
+      "sections": [
+        {
+          "heading": "Obiectul site-ului",
+          "paragraphs": [
+            "Acest site are rol de prezentare a serviciilor și facilităților Best Studios Târgu Mureș. Informațiile publicate au caracter informativ și nu constituie o ofertă contractuală."
+          ]
+        },
+        {
+          "heading": "Accesul la site",
+          "paragraphs": [
+            "Site-ul se adresează exclusiv persoanelor care au împlinit 18 ani. Prin utilizarea site-ului confirmi că îndeplinești această condiție."
+          ]
+        },
+        {
+          "heading": "Drepturi de proprietate intelectuală",
+          "paragraphs": [
+            "Toate textele, imaginile, elementele grafice și codul sursă al acestui site sunt protejate de legislația privind drepturile de autor și aparțin Best Studios Târgu Mureș sau licențiatorilor săi. Reproducerea, fără acord scris prealabil, este interzisă."
+          ]
+        },
+        {
+          "heading": "Utilizarea formularului de contact",
+          "paragraphs": [
+            "Te obligi să furnizezi informații corecte și să nu folosești formularul pentru transmiterea de conținut ilegal, ofensator sau nesolicitat. Ne rezervăm dreptul de a bloca accesul în caz de abuz."
+          ]
+        },
+        {
+          "heading": "Limitarea răspunderii",
+          "paragraphs": [
+            "Depunem eforturi pentru ca informațiile publicate să fie corecte și actuale, însă nu garantăm că site-ul va funcționa neîntrerupt sau fără erori. Nu răspundem pentru prejudicii rezultate din utilizarea site-ului sau a link-urilor către site-uri terțe."
+          ]
+        },
+        {
+          "heading": "Modificarea termenilor",
+          "paragraphs": [
+            "Putem actualiza acești termeni oricând. Versiunea aplicabilă este cea publicată pe această pagină la momentul utilizării site-ului."
+          ]
+        },
+        {
+          "heading": "Legea aplicabilă",
+          "paragraphs": [
+            "Acești termeni sunt guvernați de legea română. Eventualele litigii se soluționează pe cale amiabilă sau, în lipsa unui acord, de instanțele competente din România."
+          ]
+        }
+      ]
+    }
+  },
+  "cookieBanner": {
+    "text": "Folosim module cookie pentru funcționarea site-ului și, cu acordul tău, pentru statistici anonime.",
+    "link": "Află mai multe",
+    "accept": "Accept",
+    "decline": "Doar necesare",
+    "label": "Preferințe cookies"
+  },
+  "footer": {
+    "tagline": "Studio profesional în Târgu Mureș. Spații complet echipate, training structurat și suport permanent.",
+    "navTitle": "Navigare",
+    "contactTitle": "Contact",
+    "legalTitle": "Legal",
+    "socialTitle": "Urmărește-ne",
+    "cookies": "Politica de cookies",
+    "gdpr": "GDPR",
+    "terms": "Termeni și condiții",
+    "copyright": "Best Studios Târgu Mureș. Toate drepturile rezervate."
+  }
+}

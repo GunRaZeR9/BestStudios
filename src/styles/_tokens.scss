@@ -1,0 +1,67 @@
+/* ============================================================
+   DESIGN TOKENS — Best Studios Târgu Mureș
+   Direction: editorial, upscale, warm-neutral. Serif display +
+   neutral sans body, champagne accent. Deliberately quiet —
+   this reads as a boutique studio, not a nightlife venue.
+   ============================================================ */
+
+:root {
+  /* ── Surfaces ── */
+  --bg: #12100e;
+  --bg-deep: #0b0a09;
+  --surface: #1a1714;
+  --surface-elevated: #221e1a;
+  --surface-glass: rgba(18, 16, 14, 0.82);
+
+  /* ── Text ── */
+  --text: #f5f1ea;
+  --text-dim: #b8a996;
+  /* Lightest tone that still clears 4.5:1 on --surface, the palest surface. */
+  --text-muted: #9a9083;
+
+  /* ── Accent ── */
+  --accent: #c9ab82;
+  --accent-strong: #e3caa6;
+  --accent-soft: rgba(201, 171, 130, 0.14);
+  --accent-line: rgba(201, 171, 130, 0.32);
+
+  /* ── Feedback ── */
+  --success: #7fbf9a;
+  --error: #d98a80;
+
+  /* ── Lines ── */
+  --line: rgba(245, 241, 234, 0.09);
+  --line-strong: rgba(245, 241, 234, 0.18);
+
+  /* ── Typography ── */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* ── Rhythm ── */
+  --header-h: 76px;
+  --shell: 1180px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-gap: clamp(4rem, 9vw, 7.5rem);
+  --panel-pad: clamp(1.5rem, 3.5vw, 2.5rem);
+
+  /* ── Shape ── */
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 14px;
+
+  /* ── Elevation ── */
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 28px 80px rgba(0, 0, 0, 0.55);
+
+  /* ── Motion ── */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur: 320ms;
+
+  /* ── Layers ── */
+  --z-header: 100;
+  --z-menu: 110;
+  --z-modal: 200;
+  --z-banner: 300;
+}

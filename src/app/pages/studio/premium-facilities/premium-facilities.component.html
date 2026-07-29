@@ -1,0 +1,21 @@
+<section class="section facilities">
+  <div class="shell">
+    <p class="eyebrow" scrollReveal>{{ 'studio.premiumFacilities.eyebrow' | translate }}</p>
+    <h2 class="facilities__title" scrollReveal>{{ 'studio.premiumFacilities.title' | translate }}</h2>
+
+    <ul class="facilities__grid">
+      @for (facility of facilities; track facility.title) {
+        <li scrollReveal [delay]="$index * 70">
+          <h3>{{ facility.title }}</h3>
+          <p>{{ facility.body }}</p>
+        </li>
+      }
+    </ul>
+
+    <ul class="tags" scrollReveal>
+      @for (tag of tags; track tag) {
+        <li>{{ tag }}</li>
+      }
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+.legal .shell {
+  max-width: 780px;
+}
+
+.legal h1 {
+  font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+  max-width: 20ch;
+}
+
+.legal__meta {
+  margin-bottom: 2rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Remove once a lawyer has signed off on the drafts. */
+.legal__notice {
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  font-size: 0.86rem;
+  color: var(--text);
+}
+
+.legal__section {
+  margin-top: 2.6rem;
+}
+
+.legal__section h2 {
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  margin-bottom: 1rem;
+}
+
+.legal__section p:last-child {
+  margin-bottom: 0;
+}

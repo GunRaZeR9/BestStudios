@@ -1,0 +1,49 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color var(--dur) var(--ease);
+}
+
+.card:hover {
+  border-color: var(--accent-line);
+}
+
+.card__photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--panel-pad);
+}
+
+.card__city {
+  margin-bottom: 0.4rem;
+}
+
+.card__address {
+  margin-bottom: 0.9rem;
+  font-size: 0.84rem;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.card__short {
+  margin-bottom: 1.5rem;
+}
+
+.card__cta {
+  margin-top: auto;
+  align-self: flex-start;
+}

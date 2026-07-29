@@ -1,0 +1,13 @@
+<a class="skip-link" href="#main">{{ 'common.skipToContent' | translate }}</a>
+
+<app-header />
+
+<main id="main" class="page-transition-host" tabindex="-1">
+  <div [@routeSlide]="animationState(outlet)">
+    <router-outlet #outlet="outlet" />
+  </div>
+</main>
+
+<app-footer />
+
+<app-cookie-banner />

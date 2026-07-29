@@ -1,0 +1,25 @@
+<app-page-hero
+  [eyebrow]="'studio.hero.eyebrow' | translate"
+  [title]="'studio.hero.title' | translate"
+  [subtitle]="'studio.hero.subtitle' | translate"
+/>
+
+<app-premium-facilities />
+
+<section class="section locations">
+  <div class="shell">
+    <p class="eyebrow" scrollReveal>{{ 'studio.locations.eyebrow' | translate }}</p>
+    <h2 scrollReveal>{{ 'studio.locations.title' | translate }}</h2>
+    <p class="lead locations__lead" scrollReveal>{{ 'studio.locations.subtitle' | translate }}</p>
+
+    <ul class="locations__grid">
+      @for (location of locations; track location.id) {
+        <li scrollReveal [delay]="$index * 90">
+          <app-location-card [location]="location" (open)="selected.set(location)" />
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<app-location-modal [location]="selected()" (closed)="selected.set(null)" />

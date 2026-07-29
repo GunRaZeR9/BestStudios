@@ -1,0 +1,42 @@
+<app-page-hero
+  [eyebrow]="'training.hero.eyebrow' | translate"
+  [title]="'training.hero.title' | translate"
+  [subtitle]="'training.hero.subtitle' | translate"
+/>
+
+<section class="section">
+  <div class="shell">
+    <h2 class="program__title" scrollReveal>{{ 'training.program.title' | translate }}</h2>
+
+    <ol class="program">
+      @for (week of weeks; track week.label) {
+        <li class="step" scrollReveal [delay]="$index * 90">
+          <span class="step__label">{{ week.label }}</span>
+          <h3 class="step__title">{{ week.title }}</h3>
+          <ul class="step__items">
+            @for (item of week.items; track item) {
+              <li>{{ item }}</li>
+            }
+          </ul>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section pillars">
+  <div class="shell">
+    <ul class="pillars__grid">
+      @for (pillar of pillars; track pillar.title) {
+        <li class="card" scrollReveal [delay]="$index * 70">
+          <h3>{{ pillar.title }}</h3>
+          <p>{{ pillar.body }}</p>
+        </li>
+      }
+    </ul>
+
+    <a class="btn btn--primary pillars__cta" routerLink="/contact">
+      {{ 'nav.cta' | translate }}
+    </a>
+  </div>
+</section>

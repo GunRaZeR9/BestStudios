@@ -1,0 +1,175 @@
+<app-page-hero
+  [eyebrow]="'contact.hero.eyebrow' | translate"
+  [title]="'contact.hero.title' | translate"
+  [subtitle]="'contact.hero.subtitle' | translate"
+/>
+
+<section class="section">
+  <div class="shell contact">
+    <div class="details">
+      <div class="details__block">
+        <h2 class="details__label">{{ 'contact.details.addressLabel' | translate }}</h2>
+        <address>
+          {{ location.street }}<br />
+          {{ location.city }}, {{ location.region }}<br />
+          România
+        </address>
+      </div>
+
+      <div class="details__block">
+        <h2 class="details__label">{{ 'contact.details.phoneLabel' | translate }}</h2>
+        <p><a [href]="'tel:' + site.phone">{{ site.phoneDisplay }}</a></p>
+      </div>
+
+      <div class="details__block">
+        <h2 class="details__label">{{ 'contact.details.emailLabel' | translate }}</h2>
+        <p><a [href]="'mailto:' + site.email">{{ site.email }}</a></p>
+      </div>
+
+      <div class="details__block">
+        <h2 class="details__label">{{ 'contact.details.hoursLabel' | translate }}</h2>
+        <dl class="hours">
+          @for (row of hours; track row.days) {
+            <div>
+              <dt>{{ row.days }}</dt>
+              <dd>{{ row.value }}</dd>
+            </div>
+          }
+        </dl>
+      </div>
+    </div>
+
+    <form class="form card" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+      <h2 class="form__title">{{ 'contact.form.title' | translate }}</h2>
+
+      <div class="form__row">
+        <div class="field">
+          <label for="name">{{ 'contact.form.name' | translate }}</label>
+          <input
+            id="name"
+            type="text"
+            formControlName="name"
+            autocomplete="name"
+            [placeholder]="'contact.form.namePlaceholder' | translate"
+            [attr.aria-invalid]="showError('name')"
+            [attr.aria-describedby]="showError('name') ? 'name-error' : null"
+          />
+          @if (showError('name')) {
+            <p class="field__error" id="name-error">{{ 'contact.form.errors.required' | translate }}</p>
+          }
+        </div>
+
+        <div class="field field--narrow">
+          <label for="age">{{ 'contact.form.age' | translate }}</label>
+          <input
+            id="age"
+            type="number"
+            inputmode="numeric"
+            min="18"
+            max="99"
+            formControlName="age"
+            [placeholder]="'contact.form.agePlaceholder' | translate"
+            [attr.aria-invalid]="showError('age')"
+            [attr.aria-describedby]="showError('age') ? 'age-error' : null"
+          />
+          @if (showError('age')) {
+            <p class="field__error" id="age-error">{{ 'contact.form.errors.age' | translate }}</p>
+          }
+        </div>
+      </div>
+
+      <div class="form__row">
+        <div class="field">
+          <label for="phone">{{ 'contact.form.phone' | translate }}</label>
+          <input
+            id="phone"
+            type="tel"
+            formControlName="phone"
+            autocomplete="tel"
+            [placeholder]="'contact.form.phonePlaceholder' | translate"
+            [attr.aria-invalid]="showError('phone')"
+            [attr.aria-describedby]="showError('phone') ? 'phone-error' : null"
+          />
+          @if (showError('phone')) {
+            <p class="field__error" id="phone-error">{{ 'contact.form.errors.phone' | translate }}</p>
+          }
+        </div>
+
+        <div class="field">
+          <label for="email">{{ 'contact.form.email' | translate }}</label>
+          <input
+            id="email"
+            type="email"
+            formControlName="email"
+            autocomplete="email"
+            [placeholder]="'contact.form.emailPlaceholder' | translate"
+            [attr.aria-invalid]="showError('email')"
+            [attr.aria-describedby]="showError('email') ? 'email-error' : null"
+          />
+          @if (showError('email')) {
+            <p class="field__error" id="email-error">{{ 'contact.form.errors.email' | translate }}</p>
+          }
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">{{ 'contact.form.message' | translate }}</label>
+        <textarea
+          id="message"
+          rows="5"
+          formControlName="message"
+          [placeholder]="'contact.form.messagePlaceholder' | translate"
+          [attr.aria-invalid]="showError('message')"
+          [attr.aria-describedby]="showError('message') ? 'message-error' : null"
+        ></textarea>
+        @if (showError('message')) {
+          <p class="field__error" id="message-error">{{ 'contact.form.errors.minlength' | translate }}</p>
+        }
+      </div>
+
+      <div class="consent">
+        <input id="consent" type="checkbox" formControlName="consent" />
+        <label for="consent">{{ 'contact.form.consent' | translate }}</label>
+      </div>
+
+      <!-- Honeypot: hidden from users and assistive tech, visible to bots. -->
+      <div class="honeypot" aria-hidden="true">
+        <label for="website">Website</label>
+        <input id="website" type="text" formControlName="website" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <button type="submit" class="btn btn--primary" [disabled]="status() === 'sending'">
+        {{ (status() === 'sending' ? 'contact.form.sending' : 'contact.form.submit') | translate }}
+      </button>
+
+      <p class="form__status" role="status" aria-live="polite">
+        @switch (status()) {
+          @case ('success') {
+            <span class="is-success">{{ 'contact.form.success' | translate }}</span>
+          }
+          @case ('error') {
+            <span class="is-error">{{ 'contact.form.error' | translate }}</span>
+          }
+          @case ('rateLimited') {
+            <span class="is-error">{{ 'contact.form.rateLimited' | translate }}</span>
+          }
+        }
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- The embed pulls ~500 kB from Google; it is only mounted once scrolled to. -->
+<section class="map" #mapSection>
+  @if (mapVisible()) {
+    <iframe
+      [src]="mapUrl"
+      [title]="'contact.mapTitle' | translate"
+      width="100%"
+      height="440"
+      style="border: 0"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  }
+</section>

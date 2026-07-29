@@ -1,0 +1,51 @@
+<section class="hero">
+  <div class="shell hero__inner">
+    <p class="eyebrow">{{ 'home.hero.eyebrow' | translate }}</p>
+    <h1 class="hero__title">{{ 'home.hero.title' | translate }}</h1>
+    <p class="lead hero__lead">{{ 'home.hero.subtitle' | translate }}</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" routerLink="/contact">{{ 'home.hero.primaryCta' | translate }}</a>
+      <a class="btn btn--ghost" routerLink="/studio">{{ 'home.hero.secondaryCta' | translate }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Best Studios">
+  <div class="shell stats__grid">
+    @for (stat of stats; track stat.label) {
+      <div class="stat">
+        <span class="stat__value">{{ stat.value }}</span>
+        <span class="stat__label">{{ stat.label }}</span>
+      </div>
+    }
+  </div>
+</section>
+
+@for (preview of previews; track preview.key; let i = $index) {
+  <section class="preview section" [class.preview--flip]="i % 2 === 1">
+    <div class="shell preview__grid">
+      <div class="preview__copy" scrollReveal>
+        <p class="eyebrow">{{ 'home.' + preview.key + '.eyebrow' | translate }}</p>
+        <h2>{{ 'home.' + preview.key + '.title' | translate }}</h2>
+        <p>{{ 'home.' + preview.key + '.body' | translate }}</p>
+        <a class="btn btn--link" [routerLink]="preview.route">
+          {{ 'common.learnMore' | translate }}
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M5 12h13M13 6l6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="preview__media" scrollReveal [delay]="90">
+        <img
+          [src]="preview.image"
+          alt=""
+          width="800"
+          height="600"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </div>
+  </section>
+}

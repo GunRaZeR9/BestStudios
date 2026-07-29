@@ -1,0 +1,118 @@
+.modal {
+  width: min(880px, calc(100vw - 2rem));
+  max-height: min(88dvh, 900px);
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.modal::backdrop {
+  background: rgba(6, 5, 4, 0.72);
+  backdrop-filter: blur(3px);
+}
+
+.modal__panel {
+  position: relative;
+  max-height: inherit;
+  overflow-y: auto;
+}
+
+.modal__close {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  background: var(--surface-glass);
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--text);
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.modal__close:hover {
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+
+/* ── Gallery ── */
+.modal__gallery {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.modal__gallery img {
+  flex: 0 0 auto;
+  width: min(100%, 420px);
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  scroll-snap-align: start;
+}
+
+/* ── Body ── */
+.modal__body {
+  padding: var(--panel-pad);
+}
+
+.modal__title {
+  margin-bottom: 0.9rem;
+}
+
+.modal__description {
+  max-width: 62ch;
+}
+
+.modal__facts {
+  margin: 1.75rem 0;
+}
+
+.modal__facts > div {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 1rem;
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--line);
+}
+
+.modal__facts dt {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.modal__facts dd {
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+.modal__facts a {
+  text-decoration: none;
+}
+
+/* ── Map ── */
+.modal__map {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--line);
+  filter: grayscale(0.35) contrast(0.95);
+}
+
+@media (max-width: 560px) {
+  .modal__facts > div {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

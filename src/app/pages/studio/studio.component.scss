@@ -1,0 +1,27 @@
+.locations {
+  border-top: 1px solid var(--line);
+}
+
+.locations__lead {
+  margin-bottom: 2.5rem;
+}
+
+/* Capped at two columns by design — a location is a substantial card. */
+.locations__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.locations__grid li {
+  margin: 0;
+}
+
+@media (max-width: 780px) {
+  .locations__grid {
+    grid-template-columns: 1fr;
+  }
+}

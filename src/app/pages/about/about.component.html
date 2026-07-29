@@ -1,0 +1,38 @@
+<app-page-hero
+  [eyebrow]="'about.hero.eyebrow' | translate"
+  [title]="'about.hero.title' | translate"
+  [subtitle]="'about.hero.subtitle' | translate"
+/>
+
+<section class="section">
+  <div class="shell story">
+    <h2 scrollReveal>{{ 'about.story.title' | translate }}</h2>
+    <div class="story__body">
+      @for (paragraph of paragraphs; track $index) {
+        <p scrollReveal [delay]="$index * 70">{{ paragraph }}</p>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section mission">
+  <div class="shell">
+    <blockquote scrollReveal>
+      <p class="mission__label">{{ 'about.mission.title' | translate }}</p>
+      <p class="mission__text">{{ 'about.mission.body' | translate }}</p>
+    </blockquote>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <ul class="values">
+      @for (value of values; track value.title) {
+        <li class="card" scrollReveal [delay]="$index * 90">
+          <h3>{{ value.title }}</h3>
+          <p>{{ value.body }}</p>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

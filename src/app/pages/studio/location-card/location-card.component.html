@@ -1,0 +1,36 @@
+<article class="card">
+  <img
+    class="card__photo"
+    [src]="location().photos[0].src"
+    [width]="location().photos[0].width"
+    [height]="location().photos[0].height"
+    alt=""
+    loading="lazy"
+    decoding="async"
+  />
+
+  <div class="card__body">
+    <h3 class="card__city">
+      {{ 'studio.locations.items.' + location().id + '.name' | translate }}
+    </h3>
+
+    <p class="card__address">
+      @if (location().confirmed) {
+        {{ location().street }}, {{ location().city }}
+      } @else {
+        {{ 'studio.locations.addressPending' | translate }}
+      }
+    </p>
+
+    <p class="card__short">
+      {{ 'studio.locations.items.' + location().id + '.short' | translate }}
+    </p>
+
+    <button type="button" class="btn btn--link card__cta" (click)="open.emit()">
+      {{ 'studio.locations.viewDetails' | translate }}
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M5 12h13M13 6l6 6-6 6" />
+      </svg>
+    </button>
+  </div>
+</article>

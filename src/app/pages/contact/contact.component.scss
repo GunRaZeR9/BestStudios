@@ -1,0 +1,191 @@
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+/* ── Details column ── */
+.details__block + .details__block {
+  margin-top: 2.1rem;
+}
+
+.details__label {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.details address,
+.details p {
+  margin: 0;
+  font-style: normal;
+  color: var(--text);
+}
+
+.details a {
+  text-decoration: none;
+}
+
+.hours {
+  margin: 0;
+}
+
+.hours > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.hours dt {
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+.hours dd {
+  margin: 0;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Form ── */
+.form__title {
+  margin-bottom: 1.8rem;
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.field--narrow {
+  max-width: 160px;
+}
+
+.field label {
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+
+.field input,
+.field textarea {
+  padding: 0.75rem 0.9rem;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--accent-line);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.field__error {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--error);
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-bottom: 1.6rem;
+}
+
+.consent input {
+  margin-top: 0.28rem;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.consent label {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form__status {
+  margin: 1.1rem 0 0;
+  min-height: 1.5rem;
+  font-size: 0.88rem;
+}
+
+.is-success {
+  color: var(--success);
+}
+
+.is-error {
+  color: var(--error);
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Map ── */
+.map {
+  border-top: 1px solid var(--line);
+  line-height: 0;
+  /* Reserve the embed's height up front so mounting it causes no shift. */
+  min-height: 440px;
+  background: var(--surface);
+}
+
+.map iframe {
+  display: block;
+  filter: grayscale(0.35) contrast(0.95);
+}
+
+@media (max-width: 880px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .field--narrow {
+    max-width: none;
+  }
+}

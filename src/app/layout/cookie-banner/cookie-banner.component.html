@@ -1,0 +1,16 @@
+@if (visible()) {
+  <div class="cookie" role="region" [attr.aria-label]="'cookieBanner.label' | translate">
+    <p class="cookie__text">
+      {{ 'cookieBanner.text' | translate }}
+      <a routerLink="/politica-cookies">{{ 'cookieBanner.link' | translate }}</a>
+    </p>
+    <div class="cookie__actions">
+      <button type="button" class="btn btn--ghost" (click)="decide('declined')">
+        {{ 'cookieBanner.decline' | translate }}
+      </button>
+      <button type="button" class="btn btn--primary" (click)="decide('accepted')">
+        {{ 'cookieBanner.accept' | translate }}
+      </button>
+    </div>
+  </div>
+}

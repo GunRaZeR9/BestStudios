@@ -1,0 +1,19 @@
+<article class="section legal">
+  <div class="shell">
+    <h1>{{ title }}</h1>
+    <p class="legal__meta">{{ lastUpdatedLabel }}: {{ lastUpdated }}</p>
+
+    <p class="legal__notice">{{ draftNotice }}</p>
+
+    <p class="lead">{{ intro }}</p>
+
+    @for (section of sections; track section.heading) {
+      <section class="legal__section">
+        <h2>{{ section.heading }}</h2>
+        @for (paragraph of section.paragraphs; track $index) {
+          <p>{{ paragraph }}</p>
+        }
+      </section>
+    }
+  </div>
+</article>
